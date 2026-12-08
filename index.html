@@ -1,0 +1,168 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BLOOM — A Little World of Love</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Great+Vibes&family=Italianno&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+
+    <script type="importmap">
+    {
+        "imports": {
+            "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js"
+        }
+    }
+    </script>
+</head>
+
+<body>
+
+    <!-- Floating hearts -->
+    <div id="heart-layer"></div>
+
+    <!-- First scene -->
+    <main class="opening-scene" id="openingScene">
+
+        <div class="ambient-glow"></div>
+        <div class="grain"></div>
+
+        <header class="scene-heading">
+            <span>AN ENVELOPE OF AFFECTION</span>
+            <p>A little piece of my heart, just for you...</p>
+        </header>
+
+        <section class="letter-stage">
+
+            <div class="flower flower-one">🌹</div>
+            <div class="flower flower-two">🌹</div>
+            <div class="flower flower-three">🌹</div>
+            <div class="flower flower-four">🌹</div>
+            <div class="flower flower-five">🌿</div>
+            <div class="flower flower-six">🌿</div>
+
+            <section class="parchment" id="parchment">
+
+                <div class="paper-grain"></div>
+                <div class="lace-edge"></div>
+
+                <div class="gold-frame">
+                    <span class="corner corner-tl">❧</span>
+                    <span class="corner corner-tr">❧</span>
+                    <span class="corner corner-bl">❧</span>
+                    <span class="corner corner-br">❧</span>
+                </div>
+
+                <div class="parchment-inner">
+
+                    <p class="letter-eyebrow">A LETTER FROM THE HEART</p>
+
+                    <h1 class="letter-heading">To My<br>Dearest</h1>
+
+                    <div class="letter-divider">
+                        <span>✦</span>
+                        <span>❦</span>
+                        <span>✦</span>
+                    </div>
+
+                    <div class="letter-copy">
+
+                        <p class="letter-opening">
+                            There are a thousand things
+                            I could say...
+                        </p>
+
+                        <p class="letter-body">
+                            But perhaps the simplest words
+                            are sometimes the most meaningful.
+                            So, I made this little place,
+                            filled it with flowers and a little magic,
+                            just to remind you how special you are.
+                        </p>
+
+                        <p class="letter-body">
+                            Every flower here carries a thought,
+                            every little detail holds a feeling,
+                            and every moment is a reminder
+                            that you mean so much to me.
+                        </p>
+
+                        <p class="letter-closing">
+                            And this is only the beginning...
+                        </p>
+
+                    </div>
+
+                    <div class="letter-signature">
+                        With love, always.
+                    </div>
+
+                    <div class="wax-seal">P</div>
+
+                </div>
+
+                <!-- Satin ribbon -->
+                <button class="ribbon" id="ribbon" aria-label="Untie the ribbon">
+                    <span class="ribbon-band"></span>
+                    <span class="ribbon-loop ribbon-loop-left"></span>
+                    <span class="ribbon-loop ribbon-loop-right"></span>
+                    <span class="ribbon-knot"></span>
+                    <span class="ribbon-tail ribbon-tail-left"></span>
+                    <span class="ribbon-tail ribbon-tail-right"></span>
+                </button>
+
+            </section>
+        </section>
+
+        <footer class="bottom-caption">
+            MADE WITH LOVE, SEALED WITH MAGIC ♡
+        </footer>
+
+    </main>
+
+
+    <!-- Giant magical heart -->
+    <section class="heart-reveal" id="heartReveal">
+
+        <div class="heart-aura"></div>
+
+        <div class="heart-prompt">
+            <p>A LITTLE SURPRISE AWAITS</p>
+        </div>
+
+        <button class="giant-heart" id="giantHeart" aria-label="Open the surprise">
+            <span class="heart-symbol">♥</span>
+            <span class="heart-shine"></span>
+        </button>
+
+        <p class="heart-instruction">CLICK ME TO DISCOVER</p>
+        <div class="heart-sparkles" id="heartSparkles"></div>
+
+    </section>
+
+
+    <!-- Second scene: 3D garden -->
+    <section class="garden-scene" id="gardenScene">
+
+        <div id="gardenCanvas"></div>
+
+        <div class="garden-overlay">
+            <p class="garden-subtitle">A LITTLE WORLD I MADE FOR YOU</p>
+            <h1 class="garden-love">I love you</h1>
+            <p class="garden-message">
+                If I could give you a garden, it would bloom forever.
+            </p>
+        </div>
+
+    </section>
+
+    <script src="script.js"></script>
+    <script type="module" src="garden.js"></script>
+
+</body>
+</html>
